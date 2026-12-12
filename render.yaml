@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: pageproof
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_APP_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: STRIPE_BASE_PRICE_ID
+        sync: false
+      - key: STRIPE_METERED_PRICE_ID
+        sync: false
+      - key: STRIPE_METER_ID
+        sync: false
+      - key: STRIPE_METER_EVENT_NAME
+        value: page_scan_completed
+      - key: OLLAMA_BASE_URL
+        sync: false
+      - key: OLLAMA_MODEL
+        value: llama3.1:latest

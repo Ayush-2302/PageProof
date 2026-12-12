@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* PageProof Design Tokens (Stripe Dashboard + Payments + Pastel Illustration System) */
+    --background: 210 50% 98%;          /* #F6F9FC */
+    --foreground: 210 73% 15%;          /* #0A2540 */
+    --card: 0 0% 100%;                  /* #FFFFFF */
+    --card-foreground: 210 73% 15%;     /* #0A2540 */
+    --primary: 244 76% 59%;            /* #5246E5 (WCAG AA on #FFFFFF) */
+    --primary-foreground: 0 0% 100%;    /* #FFFFFF */
+    --secondary: 214 29% 95%;           /* #F0F3F7 */
+    --secondary-foreground: 210 73% 15%;
+    --muted: 214 29% 95%;               /* #F0F3F7 */
+    --muted-foreground: 210 21% 33%;    /* #425466 */
+    --accent: 243 100% 97%;             /* Soft lavender tint */
+    --accent-foreground: 244 65% 50%;   /* WCAG AA on lavender */
+    --destructive: 0 68% 58%;           /* #DC4C4C */
+    --destructive-foreground: 0 0% 100%;
+    --border: 213 27% 92%;              /* #E6EBF1 */
+    --input: 213 27% 88%;
+    --ring: 243 100% 68%;               /* #635BFF */
+    --radius: 0.5rem;
+
+    /* Semantic & Illustration Tokens */
+    --pp-ink: #0A2540;
+    --pp-ink-secondary: #425466;
+    --pp-accent: #635BFF;
+    --pp-surface: #FFFFFF;
+    --pp-canvas: #F6F9FC;
+    --pp-muted: #F0F3F7;
+    --pp-border: #E6EBF1;
+    --pp-success: #0E9F6E;
+    --pp-warning: #D97706;
+    --pp-error: #DC4C4C;
+    --pp-pastel-lavender: #EEF0FF;
+    --pp-pastel-purple: #DCD9FF;
+    --pp-pastel-cyan: #CFFAFE;
+    --pp-pastel-blue: #DBEAFE;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased text-[13px] leading-5;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
