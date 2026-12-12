@@ -8,10 +8,10 @@ const alertVariants = cva(
     variants: {
       variant: {
         default: 'border-border bg-white text-foreground',
-        info: 'border-indigo-200 bg-indigo-50/70 text-indigo-950',
-        success: 'border-emerald-200 bg-emerald-50/80 text-emerald-950',
-        warning: 'border-amber-200 bg-amber-50/80 text-amber-950',
-        destructive: 'border-red-200 bg-red-50/80 text-red-900',
+        info: 'border-[#DFDBFE] bg-[#F0EEFF] text-[#384152]',
+        success: 'border-[#C2E8D2] bg-[#DFF4E8] text-[#1F5E3B]',
+        warning: 'border-[#F2DFB6] bg-[#FFF3D9] text-[#7A4E0B]',
+        destructive: 'border-[#F4CECE] bg-[#FCE8E8] text-[#8F2D2D]',
       },
     },
     defaultVariants: {

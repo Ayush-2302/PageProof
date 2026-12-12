@@ -126,48 +126,48 @@ export default function ReportDetailPage() {
               </div>
             </CardHeader>
             <CardContent className="grid gap-3 grid-cols-2 sm:grid-cols-6">
-              <div className="rounded-md border border-border bg-background p-2.5">
+              <div className="rounded-md border border-border bg-secondary p-2.5">
                 <div className="text-[11px] font-medium text-muted-foreground">Axe Health Score</div>
                 <div
                   className={`text-[18px] font-semibold tabular-nums ${
                     score === null
                       ? 'text-muted-foreground'
                       : score >= 85
-                      ? 'text-[#0E9F6E]'
+                      ? 'text-[#1F5E3B]'
                       : score >= 60
-                      ? 'text-[#D97706]'
-                      : 'text-[#DC4C4C]'
+                      ? 'text-[#7A4E0B]'
+                      : 'text-[#8F2D2D]'
                   }`}
                 >
                   {score !== null ? `${score}/100` : '—'}
                 </div>
               </div>
-              <div className="rounded-md border border-red-200 bg-red-50/50 p-2.5">
-                <div className="text-[11px] font-medium text-[#B91C1C]">Critical</div>
+              <div className="rounded-md border border-[#F4CECE] bg-[#FCE8E8] p-2.5">
+                <div className="text-[11px] font-medium text-[#8F2D2D]">Critical</div>
                 <div className="text-[18px] font-semibold tabular-nums text-foreground">
                   {report.summary?.critical ?? 0}
                 </div>
               </div>
-              <div className="rounded-md border border-amber-200 bg-amber-50/50 p-2.5">
-                <div className="text-[11px] font-medium text-[#B45309]">Serious</div>
+              <div className="rounded-md border border-[#F2DFB6] bg-[#FFF3D9] p-2.5">
+                <div className="text-[11px] font-medium text-[#7A4E0B]">Serious</div>
                 <div className="text-[18px] font-semibold tabular-nums text-foreground">
                   {report.summary?.serious ?? 0}
                 </div>
               </div>
-              <div className="rounded-md border border-indigo-200 bg-indigo-50/50 p-2.5">
-                <div className="text-[11px] font-medium text-[#4B40D6]">Moderate</div>
+              <div className="rounded-md border border-[#DFDBFE] bg-[#F0EEFF] p-2.5">
+                <div className="text-[11px] font-medium text-foreground">Moderate</div>
                 <div className="text-[18px] font-semibold tabular-nums text-foreground">
                   {report.summary?.moderate ?? 0}
                 </div>
               </div>
-              <div className="rounded-md border border-border bg-muted/40 p-2.5">
+              <div className="rounded-md border border-[#D5E6FA] bg-[#EEF6FF] p-2.5">
                 <div className="text-[11px] font-medium text-muted-foreground">Minor</div>
                 <div className="text-[18px] font-semibold tabular-nums text-foreground">
                   {report.summary?.minor ?? 0}
                 </div>
               </div>
-              <div className="rounded-md border border-emerald-200 bg-emerald-50/50 p-2.5">
-                <div className="text-[11px] font-medium text-[#0A7A54]">Passed checks</div>
+              <div className="rounded-md border border-[#C2E8D2] bg-[#DFF4E8] p-2.5">
+                <div className="text-[11px] font-medium text-[#1F5E3B]">Passed checks</div>
                 <div className="text-[18px] font-semibold tabular-nums text-foreground">
                   {report.summary?.passes ?? 0}
                 </div>
@@ -182,7 +182,7 @@ export default function ReportDetailPage() {
                   <ScanWarningIllustration />
                 </div>
                 <div className="space-y-1.5">
-                  <div className="text-[14px] font-semibold text-[#DC4C4C]">
+                  <div className="text-[14px] font-semibold text-[#8F2D2D]">
                     Scan failed ({report.error?.code || 'ERROR'}) — $0.00 billed
                   </div>
                   <p className="text-[12.5px] text-muted-foreground">
@@ -217,7 +217,7 @@ export default function ReportDetailPage() {
                         href={v.helpUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-1 text-[11.5px] font-medium text-primary hover:underline"
+                        className="inline-flex items-center gap-1 text-[11.5px] font-medium text-foreground underline decoration-[#8B83F6] underline-offset-2"
                       >
                         Axe docs
                         <ExternalLink className="h-3 w-3" />
@@ -228,7 +228,7 @@ export default function ReportDetailPage() {
                     <p className="text-[12.5px] text-muted-foreground">{v.description}</p>
 
                     {v.remediation?.summary && (
-                      <div className="rounded-md border border-[#DCD9FF] bg-[#EEF0FF]/45 p-3 space-y-2">
+                      <div className="rounded-md border border-[#DFDBFE] bg-[#F0EEFF] p-3 space-y-2">
                         <div className="flex items-center justify-between gap-2">
                           <div className="flex items-center gap-2">
                             {idx === 0 && (
@@ -237,12 +237,12 @@ export default function ReportDetailPage() {
                               </div>
                             )}
                             <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-foreground">
-                              <Sparkles className="h-3.5 w-3.5 text-primary" />
+                              <Sparkles className="h-3.5 w-3.5 text-[#8B83F6]" />
                               AI-assisted remediation suggestion
                             </span>
                           </div>
                           {v.remediation.wcagCriteria && (
-                            <span className="text-[11px] font-medium text-primary">
+                            <span className="rounded border border-[#DFDBFE] bg-white px-1.5 py-0.5 text-[11px] font-medium text-foreground">
                               {v.remediation.wcagCriteria}
                             </span>
                           )}

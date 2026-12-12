@@ -6,7 +6,7 @@ export const Card = React.forwardRef(function Card({ className, ...props }, ref)
     <div
       ref={ref}
       className={cn(
-        'rounded-lg border border-border bg-card text-card-foreground shadow-[0_1px_2px_rgba(16,24,40,0.04)]',
+        'rounded-lg border border-border bg-card text-card-foreground shadow-[0_1px_2px_rgba(56,65,82,0.03)]',
         className
       )}
       {...props}
@@ -21,7 +21,7 @@ export const CardHeader = React.forwardRef(function CardHeader(
   return (
     <div
       ref={ref}
-      className={cn('flex flex-col space-y-1 px-4 py-3.5 border-b border-border/70', className)}
+      className={cn('flex flex-col space-y-1 px-4 py-3.5 border-b border-border', className)}
       {...props}
     />
   );

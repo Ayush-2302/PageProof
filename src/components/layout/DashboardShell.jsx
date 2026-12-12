@@ -46,7 +46,7 @@ export function DashboardShell({ title, subtitle, breadcrumbs, actions, children
               PageProof
             </span>
           </Link>
-          <span className="ml-auto rounded border border-border bg-secondary px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
+          <span className="ml-auto rounded border border-[#DFDBFE] bg-[#F0EEFF] px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wide text-foreground">
             Sandbox
           </span>
         </div>
@@ -71,17 +71,22 @@ export function DashboardShell({ title, subtitle, breadcrumbs, actions, children
                   className={cn(
                     'relative flex items-center gap-2.5 rounded-md px-2.5 py-1.5 text-[12.5px] font-medium transition-colors',
                     active
-                      ? 'bg-accent text-accent-foreground'
-                      : 'text-muted-foreground hover:bg-secondary/70 hover:text-foreground'
+                      ? 'bg-[#F0EEFF] text-foreground'
+                      : 'text-muted-foreground hover:bg-secondary hover:text-foreground'
                   )}
                 >
                   {active && (
                     <span
-                      className="absolute left-0 top-1.5 bottom-1.5 w-[2.5px] rounded-r bg-primary"
+                      className="absolute left-0 top-1.5 bottom-1.5 w-[2.5px] rounded-r bg-[#8B83F6]"
                       aria-hidden="true"
                     />
                   )}
-                  <Icon className="h-3.5 w-3.5 shrink-0" />
+                  <Icon
+                    className={cn(
+                      'h-3.5 w-3.5 shrink-0',
+                      active ? 'text-[#8B83F6]' : 'text-muted-foreground'
+                    )}
+                  />
                   <span>{item.label}</span>
                 </Link>
               );
@@ -94,7 +99,7 @@ export function DashboardShell({ title, subtitle, breadcrumbs, actions, children
         {workspace ? (
           <>
             <div className="flex items-center gap-2.5">
-              <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-border bg-secondary text-[11px] font-semibold uppercase text-foreground">
+              <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#DFDBFE] bg-[#F0EEFF] text-[11px] font-semibold uppercase text-foreground">
                 {(workspace.name || workspace.email || 'W').slice(0, 1)}
               </div>
               <div className="min-w-0">
@@ -149,7 +154,7 @@ export function DashboardShell({ title, subtitle, breadcrumbs, actions, children
       {mobileOpen && (
         <div className="fixed inset-0 z-50 flex md:hidden">
           <div
-            className="fixed inset-0 bg-slate-900/30"
+            className="fixed inset-0 bg-[#384152]/20"
             onClick={() => setMobileOpen(false)}
           />
           <div className="relative z-10 w-[240px] h-full">{sidebarContent}</div>

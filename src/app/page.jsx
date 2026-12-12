@@ -115,7 +115,7 @@ export default function OverviewPage() {
                 <div className="text-[22px] font-semibold tracking-tight tabular-nums text-foreground">
                   {stats?.failedReports ?? 0}
                 </div>
-                <div className="text-[11px] text-[#0A7A54] font-medium">
+                <div className="text-[11px] text-[#1F5E3B] font-medium">
                   $0.00 charged for failures
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function OverviewPage() {
                 <div className="text-[11.5px] font-medium text-muted-foreground">
                   Estimated cycle total
                 </div>
-                <div className="text-[22px] font-semibold tracking-tight tabular-nums text-primary">
+                <div className="text-[22px] font-semibold tracking-tight tabular-nums text-foreground">
                   {formatUsdFromCents(500 + (stats?.usageAmountCents ?? 0))}
                 </div>
                 <div className="text-[11px] text-muted-foreground tabular-nums">
@@ -134,7 +134,7 @@ export default function OverviewPage() {
             </div>
           </Card>
 
-          {/* Real Severity Distribution Bar across persisted reports */}
+          {/* Real Severity Distribution Bar (soft pastel palette) */}
           <Card>
             <CardHeader className="flex-row items-center justify-between space-y-0">
               <CardTitle>Issue severity distribution (latest 20 completed reports)</CardTitle>
@@ -143,27 +143,27 @@ export default function OverviewPage() {
               </span>
             </CardHeader>
             <CardContent className="space-y-3">
-              <div className="flex h-2.5 w-full overflow-hidden rounded-full bg-secondary">
+              <div className="flex h-2.5 w-full overflow-hidden rounded-full bg-secondary border border-border">
                 {totalIssues > 0 && (
                   <>
                     <div
                       style={{ width: `${(issueTotals.critical / totalIssues) * 100}%` }}
-                      className="bg-[#DC4C4C]"
+                      className="bg-[#F2B8B8]"
                       title={`Critical: ${issueTotals.critical}`}
                     />
                     <div
                       style={{ width: `${(issueTotals.serious / totalIssues) * 100}%` }}
-                      className="bg-[#D97706]"
+                      className="bg-[#F5D99B]"
                       title={`Serious: ${issueTotals.serious}`}
                     />
                     <div
                       style={{ width: `${(issueTotals.moderate / totalIssues) * 100}%` }}
-                      className="bg-[#635BFF]"
+                      className="bg-[#8B83F6]"
                       title={`Moderate: ${issueTotals.moderate}`}
                     />
                     <div
                       style={{ width: `${(issueTotals.minor / totalIssues) * 100}%` }}
-                      className="bg-[#94A3B8]"
+                      className="bg-[#9EE0E0]"
                       title={`Minor: ${issueTotals.minor}`}
                     />
                   </>
@@ -171,19 +171,19 @@ export default function OverviewPage() {
               </div>
               <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-[12px] text-muted-foreground tabular-nums">
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-[#DC4C4C]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#F2B8B8] border border-[#E59E9E]" />
                   Critical: <strong className="text-foreground">{issueTotals.critical}</strong>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-[#D97706]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#F5D99B] border border-[#E5C27A]" />
                   Serious: <strong className="text-foreground">{issueTotals.serious}</strong>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-[#635BFF]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#8B83F6]" />
                   Moderate: <strong className="text-foreground">{issueTotals.moderate}</strong>
                 </span>
                 <span className="inline-flex items-center gap-1.5">
-                  <span className="h-2 w-2 rounded-full bg-[#94A3B8]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#9EE0E0] border border-[#7DCCCC]" />
                   Minor: <strong className="text-foreground">{issueTotals.minor}</strong>
                 </span>
               </div>

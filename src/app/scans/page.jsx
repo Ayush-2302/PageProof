@@ -102,7 +102,7 @@ export default function ScansPage() {
                       <TableCell className="tabular-nums font-medium">
                         {job.billableEventsRecorded}
                       </TableCell>
-                      <TableCell className="max-w-[220px] truncate text-[11.5px] text-[#DC4C4C]">
+                      <TableCell className="max-w-[220px] truncate text-[11.5px] text-[#8F2D2D]">
                         {job.errorMessage || '—'}
                       </TableCell>
                       <TableCell className="text-[12px] text-muted-foreground whitespace-nowrap">

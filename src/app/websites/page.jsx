@@ -214,7 +214,7 @@ export default function WebsitesPage() {
                           href={site.url}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1 text-[11.5px] text-muted-foreground hover:text-primary"
+                          className="inline-flex items-center gap-1 text-[11.5px] text-muted-foreground hover:text-foreground"
                         >
                           {site.url}
                           <ExternalLink className="h-3 w-3" />

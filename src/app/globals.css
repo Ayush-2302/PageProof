@@ -4,41 +4,44 @@
 
 @layer base {
   :root {
-    /* PageProof Design Tokens (Stripe Dashboard + Payments + Pastel Illustration System) */
-    --background: 210 50% 98%;          /* #F6F9FC */
-    --foreground: 210 73% 15%;          /* #0A2540 */
+    /* PageProof Light Design System */
+    --background: 240 50% 99%;          /* #FCFCFE */
+    --foreground: 219 19% 27%;          /* #384152 */
     --card: 0 0% 100%;                  /* #FFFFFF */
-    --card-foreground: 210 73% 15%;     /* #0A2540 */
-    --primary: 244 76% 59%;            /* #5246E5 (WCAG AA on #FFFFFF) */
-    --primary-foreground: 0 0% 100%;    /* #FFFFFF */
-    --secondary: 214 29% 95%;           /* #F0F3F7 */
-    --secondary-foreground: 210 73% 15%;
-    --muted: 214 29% 95%;               /* #F0F3F7 */
-    --muted-foreground: 210 21% 33%;    /* #425466 */
-    --accent: 243 100% 97%;             /* Soft lavender tint */
-    --accent-foreground: 244 65% 50%;   /* WCAG AA on lavender */
-    --destructive: 0 68% 58%;           /* #DC4C4C */
-    --destructive-foreground: 0 0% 100%;
-    --border: 213 27% 92%;              /* #E6EBF1 */
-    --input: 213 27% 88%;
-    --ring: 243 100% 68%;               /* #635BFF */
+    --card-foreground: 219 19% 27%;     /* #384152 */
+    --primary: 244 86% 74%;             /* #8B83F6 Soft Lavender */
+    --primary-foreground: 222 21% 16%;  /* #202531 Readable dark-grey ink */
+    --secondary: 230 50% 98%;           /* #F6F7FC */
+    --secondary-foreground: 219 19% 27%;/* #384152 */
+    --muted: 230 50% 98%;               /* #F6F7FC */
+    --muted-foreground: 220 13% 41%;    /* #5C6577 (WCAG AA on #FFFFFF/#F6F7FC) */
+    --accent: 247 100% 97%;             /* #F0EEFF Lavender Surface */
+    --accent-foreground: 219 19% 27%;   /* #384152 */
+    --destructive: 0 74% 95%;           /* #FCE8E8 Soft Error */
+    --destructive-foreground: 0 52% 37%;/* #8F2D2D */
+    --border: 231 27% 93%;              /* #E9EAF1 */
+    --input: 231 24% 89%;               /* #DDE0EA */
+    --ring: 244 86% 74%;                /* #8B83F6 */
     --radius: 0.5rem;
 
-    /* Semantic & Illustration Tokens */
-    --pp-ink: #0A2540;
-    --pp-ink-secondary: #425466;
-    --pp-accent: #635BFF;
-    --pp-surface: #FFFFFF;
-    --pp-canvas: #F6F9FC;
-    --pp-muted: #F0F3F7;
-    --pp-border: #E6EBF1;
-    --pp-success: #0E9F6E;
-    --pp-warning: #D97706;
-    --pp-error: #DC4C4C;
-    --pp-pastel-lavender: #EEF0FF;
-    --pp-pastel-purple: #DCD9FF;
-    --pp-pastel-cyan: #CFFAFE;
-    --pp-pastel-blue: #DBEAFE;
+    /* Named PageProof Design Tokens */
+    --pp-bg: #FCFCFE;
+    --pp-bg-secondary: #F6F7FC;
+    --pp-surface-lavender: #F0EEFF;
+    --pp-surface-blue: #EEF6FF;
+    --pp-surface-cyan: #EAF8F8;
+    --pp-card: #FFFFFF;
+    --pp-border: #E9EAF1;
+    --pp-accent: #8B83F6;
+    --pp-text-primary: #384152;
+    --pp-text-secondary: #5C6577;
+    --pp-text-subtle: #7A8494;
+    --pp-success-bg: #DFF4E8;
+    --pp-success-text: #1F5E3B;
+    --pp-warning-bg: #FFF3D9;
+    --pp-warning-text: #7A4E0B;
+    --pp-error-bg: #FCE8E8;
+    --pp-error-text: #8F2D2D;
   }
 
   * {

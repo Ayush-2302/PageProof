@@ -166,10 +166,10 @@ function ReportsContent() {
                         <span
                           className={
                             score >= 85
-                              ? 'text-[#0E9F6E]'
+                              ? 'text-[#1F5E3B]'
                               : score >= 60
-                              ? 'text-[#D97706]'
-                              : 'text-[#DC4C4C]'
+                              ? 'text-[#7A4E0B]'
+                              : 'text-[#8F2D2D]'
                           }
                         >
                           {score}/100
@@ -178,10 +178,10 @@ function ReportsContent() {
                         '—'
                       )}
                     </TableCell>
-                    <TableCell className="tabular-nums font-medium text-[#DC4C4C]">
+                    <TableCell className="tabular-nums font-medium text-[#8F2D2D]">
                       {rep.summary?.critical ?? 0}
                     </TableCell>
-                    <TableCell className="tabular-nums font-medium text-[#D97706]">
+                    <TableCell className="tabular-nums font-medium text-[#7A4E0B]">
                       {rep.summary?.serious ?? 0}
                     </TableCell>
                     <TableCell className="tabular-nums">

@@ -87,7 +87,7 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
               Playwright renders the public page and runs Axe-core checks. Only completed, persisted reports create a $0.05 Stripe meter event.
             </CardDescription>
           </div>
-          <span className="hidden sm:inline-flex items-center rounded border border-border bg-secondary px-2 py-0.5 text-[11px] font-medium text-muted-foreground tabular-nums">
+          <span className="hidden sm:inline-flex items-center rounded border border-[#DFDBFE] bg-[#F0EEFF] px-2 py-0.5 text-[11px] font-medium text-foreground tabular-nums">
             $0.05 / completed page
           </span>
         </div>
@@ -96,7 +96,7 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
         {!isActive && (
           <Alert variant="warning" className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2">
-              <ShieldAlert className="h-4 w-4 shrink-0 text-[#D97706]" />
+              <ShieldAlert className="h-4 w-4 shrink-0 text-[#7A4E0B]" />
               <span>
                 Activate your Starter plan via Stripe Checkout before running verified scans.
               </span>
@@ -140,7 +140,7 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
                 resetKey();
               }}
               disabled={!isActive || running}
-              className="flex h-8 w-full rounded-md border border-input bg-white px-2.5 text-[13px] text-foreground shadow-xs focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
+              className="flex h-8 w-full rounded-md border border-input bg-white px-2.5 text-[13px] text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-50"
             >
               <option value={1}>1 page ($0.05)</option>
               <option value={2}>Up to 2 pages</option>
@@ -164,8 +164,8 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
         </form>
 
         {running && (
-          <div className="flex flex-wrap items-center gap-2 rounded-md border border-border bg-background px-3 py-2 text-[11.5px] text-muted-foreground">
-            <Loader2 className="h-3.5 w-3.5 animate-spin text-primary" />
+          <div className="flex flex-wrap items-center gap-2 rounded-md border border-[#DFDBFE] bg-[#F0EEFF] px-3 py-2 text-[11.5px] text-foreground">
+            <Loader2 className="h-3.5 w-3.5 animate-spin text-[#8B83F6]" />
             <span>
               Executing pipeline: SSRF &amp; DNS check → Playwright Chromium → Axe-core analysis → MongoDB persistence → Stripe meter event
             </span>
@@ -177,7 +177,7 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
         </p>
 
         {result && (
-          <div className="rounded-md border border-border bg-background p-3 space-y-3">
+          <div className="rounded-md border border-border bg-secondary p-3 space-y-3">
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-start gap-3">
                 <div className="w-16 shrink-0 hidden sm:block">
@@ -185,7 +185,7 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
                 </div>
                 <div className="space-y-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <CheckCircle2 className={jobFailed ? 'h-4 w-4 text-[#DC4C4C]' : 'h-4 w-4 text-[#0E9F6E]'} />
+                    <CheckCircle2 className={jobFailed ? 'h-4 w-4 text-[#8F2D2D]' : 'h-4 w-4 text-[#1F5E3B]'} />
                     <span className="text-[12.5px] font-semibold text-foreground">
                       Scan job {result.scanJob?.status}
                     </span>
@@ -223,7 +223,7 @@ export function ScanRunnerCard({ defaultUrl = '', onScanCompleted }) {
                         {rep.summary?.minor || 0} minor
                       </div>
                     ) : (
-                      <div className="text-[11px] text-[#DC4C4C]">
+                      <div className="text-[11px] text-[#8F2D2D]">
                         {rep.error?.message || 'Scan failed ($0.00 billed)'}
                       </div>
                     )}

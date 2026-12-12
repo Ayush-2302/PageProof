@@ -203,15 +203,15 @@ function BillingContent() {
                       {summary?.failedUnbilledCount ?? 0}
                     </td>
                     <td className="px-3 py-2 text-right tabular-nums text-muted-foreground">$0.00</td>
-                    <td className="px-3 py-2 text-right tabular-nums text-[#0A7A54] font-medium">
+                    <td className="px-3 py-2 text-right tabular-nums text-[#1F5E3B] font-medium">
                       $0.00
                     </td>
                   </tr>
-                  <tr className="bg-muted/30 font-semibold">
+                  <tr className="bg-[#F0EEFF] font-semibold">
                     <td colSpan={3} className="px-3 py-2.5 text-foreground">
                       Estimated current cycle total
                     </td>
-                    <td className="px-3 py-2.5 text-right tabular-nums text-primary text-[14px]">
+                    <td className="px-3 py-2.5 text-right tabular-nums text-foreground text-[14px]">
                       {formatUsdFromCents(summary?.totalEstimatedCents ?? 0)}
                     </td>
                   </tr>
@@ -274,7 +274,7 @@ function BillingContent() {
             </div>
             <div className="flex items-center justify-between">
               <span className="text-muted-foreground">Failed scans unbilled</span>
-              <span className="font-medium text-[#0A7A54] tabular-nums">
+              <span className="font-medium text-[#1F5E3B] tabular-nums">
                 {summary?.failedUnbilledCount ?? 0} ($0.00)
               </span>
             </div>
@@ -287,8 +287,8 @@ function BillingContent() {
                   : 'Ledger synced'}
               </span>
             </div>
-            <div className="flex items-start gap-2 rounded border border-border bg-muted/40 p-2.5 text-[11px] text-muted-foreground">
-              <ShieldCheck className="h-3.5 w-3.5 shrink-0 mt-0.5 text-primary" />
+            <div className="flex items-start gap-2 rounded border border-[#DFDBFE] bg-[#F0EEFF] p-2.5 text-[11px] text-foreground">
+              <ShieldCheck className="h-3.5 w-3.5 shrink-0 mt-0.5 text-[#8B83F6]" />
               <span>
                 Every completed page emits a deterministic idempotency key so retries never double-bill.
               </span>
